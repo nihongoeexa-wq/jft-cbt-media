@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+  <defs>
+    <style>
+      .road { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; }
+      .road-fill { fill: #ffffff; }
+      .bldg-neutral { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 2; rx: 8; }
+      .bldg-target { fill: #fffbeb; stroke: #1e3a8a; stroke-width: 3; rx: 10; }
+      .badge { fill: #1e3a8a; }
+      .badge-text { font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; font-size: 24px; font-weight: 800; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .jp-label { font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; font-weight: 700; fill: #1e293b; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Latar Peta -->
+  <rect x="0" y="0" width="800" height="640" fill="#f8fafc"/>
+  <rect x="8" y="8" width="784" height="624" fill="none" stroke="#cbd5e1" stroke-width="2" rx="12"/>
+
+  <!-- Kompas Utara -->
+  <g transform="translate(738, 52)">
+    <circle cx="0" cy="0" r="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <polygon points="0,-16 -6,2 0,-2 6,2" fill="#dc2626"/>
+    <polygon points="0,16 -6,2 0,6 6,2" fill="#94a3b8"/>
+    <text x="0" y="-28" class="jp-label" font-size="14">北</text>
+  </g>
+
+  <!-- Sungai (川) -->
+  <rect x="10" y="148" width="780" height="60" fill="#bae6fd"/>
+  <line x1="10" y1="148" x2="790" y2="148" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="10" y1="208" x2="790" y2="208" stroke="#38bdf8" stroke-width="2.5"/>
+  <path d="M55,172 Q75,164 95,172 T135,172 M195,186 Q215,178 235,186 T275,186 M510,172 Q530,164 550,172 T590,172 M645,188 Q665,180 685,188 T725,188" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+  <text x="120" y="185" class="jp-label" font-size="18" fill="#0369a1">川</text>
+  <text x="680" y="185" class="jp-label" font-size="18" fill="#0369a1">川</text>
+
+  <!-- Jaringan Jalan (Outline) -->
+  <rect x="40" y="90" width="720" height="40" class="road"/>
+  <rect x="40" y="303" width="720" height="40" class="road"/>
+  <rect x="40" y="430" width="720" height="40" class="road"/>
+  <rect x="400" y="548" width="360" height="34" class="road"/>
+  <rect x="370" y="24" width="60" height="596" class="road"/>
+
+  <!-- Penutup Persimpangan agar Jalan Mulus -->
+  <rect x="42" y="92" width="716" height="36" class="road-fill"/>
+  <rect x="42" y="305" width="716" height="36" class="road-fill"/>
+  <rect x="42" y="432" width="716" height="36" class="road-fill"/>
+  <rect x="402" y="550" width="356" height="30" class="road-fill"/>
+  <rect x="372" y="26" width="56" height="592" class="road-fill"/>
+
+  <!-- Garis Putus-putus Jalan Utama -->
+  <line x1="400" y1="36" x2="400" y2="575" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10,10"/>
+
+  <!-- Jembatan (橋) di atas Sungai -->
+  <rect x="364" y="142" width="8" height="72" fill="#64748b" rx="2"/>
+  <rect x="428" y="142" width="8" height="72" fill="#64748b" rx="2"/>
+  <line x1="362" y1="142" x2="374" y2="142" stroke="#334155" stroke-width="3"/>
+  <line x1="362" y1="214" x2="374" y2="214" stroke="#334155" stroke-width="3"/>
+  <line x1="426" y1="142" x2="438" y2="142" stroke="#334155" stroke-width="3"/>
+  <line x1="426" y1="214" x2="438" y2="214" stroke="#334155" stroke-width="3"/>
+
+  <!-- Bangunan Netral (Dekorasi Lingkungan) -->
+  <rect x="90" y="28" width="90" height="50" class="bldg-neutral"/>
+  <rect x="485" y="28" width="110" height="50" class="bldg-neutral"/>
+  <rect x="95" y="238" width="105" height="52" class="bldg-neutral"/>
+  <rect x="235" y="238" width="85" height="52" class="bldg-neutral"/>
+  <rect x="630" y="238" width="95" height="52" class="bldg-neutral"/>
+  <rect x="85" y="366" width="80" height="52" class="bldg-neutral"/>
+  <rect x="520" y="366" width="115" height="52" class="bldg-neutral"/>
+  <rect x="110" y="492" width="115" height="55" class="bldg-neutral"/>
+  <rect x="250" y="492" width="90" height="55" class="bldg-neutral"/>
+
+  <!-- Dekorasi Pohon -->
+  <g fill="#86efac" stroke="#22c55e" stroke-width="1.5">
+    <circle cx="660" cy="54" r="14"/>
+    <circle cx="680" cy="60" r="12"/>
+    <circle cx="670" cy="44" r="11"/>
+    <circle cx="670" cy="515" r="14"/>
+    <circle cx="692" cy="520" r="12"/>
+  </g>
+
+  <!-- Ikon Lampu Merah 1 (一つ目の信号) -->
+  <g transform="translate(442, 396)">
+    <line x1="22" y1="22" x2="22" y2="34" stroke="#475569" stroke-width="3"/>
+    <rect x="0" y="0" width="44" height="20" rx="5" fill="#334155"/>
+    <circle cx="10" cy="10" r="4.5" fill="#22c55e"/>
+    <circle cx="22" cy="10" r="4.5" fill="#facc15"/>
+    <circle cx="34" cy="10" r="4.5" fill="#ef4444"/>
+  </g>
+
+  <!-- Ikon Lampu Merah 2 (二つ目の信号) -->
+  <g transform="translate(442, 269)">
+    <line x1="22" y1="22" x2="22" y2="34" stroke="#475569" stroke-width="3"/>
+    <rect x="0" y="0" width="44" height="20" rx="5" fill="#334155"/>
+    <circle cx="10" cy="10" r="4.5" fill="#22c55e"/>
+    <circle cx="22" cy="10" r="4.5" fill="#facc15"/>
+    <circle cx="34" cy="10" r="4.5" fill="#ef4444"/>
+  </g>
+
+  <!-- Bangunan Target A (Belokan Kanan Pertama Tanpa Lampu Merah) -->
+  <g>
+    <rect x="500" y="486" width="96" height="54" class="bldg-target"/>
+    <circle cx="548" cy="513" r="19" class="badge"/>
+    <text x="548" y="513" class="badge-text">A</text>
+  </g>
+
+  <!-- Bangunan Target B (Lampu Merah Pertama Belok Kiri) -->
+  <g>
+    <rect x="195" y="362" width="96" height="58" class="bldg-target"/>
+    <circle cx="243" cy="391" r="19" class="badge"/>
+    <text x="243" y="391" class="badge-text">B</text>
+  </g>
+
+  <!-- Bangunan Target C (Lampu Merah Kedua Belok Kanan) -->
+  <g>
+    <rect x="500" y="235" width="96" height="58" class="bldg-target"/>
+    <circle cx="548" cy="264" r="19" class="badge"/>
+    <text x="548" y="264" class="badge-text">C</text>
+  </g>
+
+  <!-- Bangunan Target D (Lewat Jembatan, Perempatan Pertama Belok Kiri -> Sisi Kanan) -->
+  <g>
+    <rect x="245" y="22" width="96" height="58" class="bldg-target"/>
+    <circle cx="293" cy="51" r="19" class="badge"/>
+    <text x="293" y="51" class="badge-text">D</text>
+  </g>
+
+  <!-- Titik Awal (いまここ) -->
+  <g transform="translate(400, 608)">
+    <polygon points="0,-32 -11,-14 -4,-14 -4,0 4,0 4,-14 11,-14" fill="#dc2626"/>
+    <rect x="-46" y="4" width="92" height="24" rx="12" fill="#dc2626"/>
+    <text x="0" y="20" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">いまここ</text>
+  </g>
+</svg>
