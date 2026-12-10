@@ -55,14 +55,14 @@
   <g>
     <rect x="210" y="512" width="380" height="68" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" rx="10"/>
     <rect x="290" y="512" width="60" height="12" fill="#2563eb"/>
-    <text x="415" y="555" class="jp-title" font-size="26" fill="#1e3a8a">駅（北口）</text>
+    <text x="480" y="555" class="jp-title" font-size="26" fill="#1e3a8a">駅（北口）</text>
   </g>
 
   <!-- Titik Awal (いまここ) di Pintu Utara Stasiun -->
-  <g transform="translate(320, 504)">
+  <g transform="translate(320, 508)">
     <polygon points="0,-16 -8,-4 -3,-4 -3,6 3,6 3,-4 8,-4" fill="#dc2626"/>
-    <rect x="-42" y="20" width="84" height="22" rx="11" fill="#dc2626"/>
-    <text x="0" y="35" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">いまここ</text>
+    <rect x="-44" y="24" width="88" height="24" rx="12" fill="#dc2626"/>
+    <text x="0" y="40" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">いまここ</text>
   </g>
 
   <!-- Bangunan Netral Pengisi Sudut Kiri Atas -->
