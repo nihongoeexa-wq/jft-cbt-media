@@ -28,8 +28,8 @@
   <line x1="10" y1="148" x2="790" y2="148" stroke="#38bdf8" stroke-width="2.5"/>
   <line x1="10" y1="208" x2="790" y2="208" stroke="#38bdf8" stroke-width="2.5"/>
   <path d="M55,172 Q75,164 95,172 T135,172 M195,186 Q215,178 235,186 T275,186 M510,172 Q530,164 550,172 T590,172 M645,188 Q665,180 685,188 T725,188" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
-  <text x="120" y="185" class="jp-label" font-size="18" fill="#0369a1">川</text>
-  <text x="680" y="185" class="jp-label" font-size="18" fill="#0369a1">川</text>
+  <text x="165" y="185" class="jp-label" font-size="18" fill="#0369a1">川</text>
+  <text x="615" y="185" class="jp-label" font-size="18" fill="#0369a1">川</text>
 
   <!-- Jaringan Jalan (Outline) -->
   <rect x="40" y="90" width="720" height="40" class="road"/>
@@ -46,7 +46,7 @@
   <rect x="372" y="26" width="56" height="592" class="road-fill"/>
 
   <!-- Garis Putus-putus Jalan Utama -->
-  <line x1="400" y1="36" x2="400" y2="575" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10,10"/>
+  <line x1="400" y1="36" x2="400" y2="555" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10,10"/>
 
   <!-- Jembatan (橋) di atas Sungai -->
   <rect x="364" y="142" width="8" height="72" fill="#64748b" rx="2"/>
@@ -123,7 +123,7 @@
   </g>
 
   <!-- Titik Awal (いまここ) -->
-  <g transform="translate(400, 608)">
+  <g transform="translate(400, 594)">
     <polygon points="0,-32 -11,-14 -4,-14 -4,0 4,0 4,-14 11,-14" fill="#dc2626"/>
     <rect x="-46" y="4" width="92" height="24" rx="12" fill="#dc2626"/>
     <text x="0" y="20" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">いまここ</text>
