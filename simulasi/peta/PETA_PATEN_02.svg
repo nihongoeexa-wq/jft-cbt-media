@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <style>
+      .road { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; }
+      .road-fill { fill: #ffffff; }
+      .bldg-public { fill: #ffffff; stroke: #64748b; stroke-width: 2.2; rx: 10; }
+      .bldg-neutral { fill: #e2e8f0; stroke: #cbd5e1; stroke-width: 2; rx: 8; }
+      .bldg-target { fill: #fffbeb; stroke: #1e3a8a; stroke-width: 3; rx: 10; }
+      .badge { fill: #1e3a8a; }
+      .badge-text { font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; font-size: 23px; font-weight: 800; fill: #ffffff; text-anchor: middle; dominant-baseline: central; }
+      .jp-title { font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Latar Peta -->
+  <rect x="0" y="0" width="800" height="600" fill="#f8fafc"/>
+  <rect x="8" y="8" width="784" height="584" fill="none" stroke="#cbd5e1" stroke-width="2" rx="12"/>
+
+  <!-- Kompas Utara -->
+  <g transform="translate(52, 54)">
+    <circle cx="0" cy="0" r="22" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+    <polygon points="0,-14 -5,2 0,-2 5,2" fill="#dc2626"/>
+    <polygon points="0,14 -5,2 0,5 5,2" fill="#94a3b8"/>
+    <text x="0" y="-26" class="jp-title" font-size="13">北</text>
+  </g>
+
+  <!-- Jaringan Jalan (Outline) -->
+  <rect x="20" y="435" width="760" height="60" class="road"/>
+  <rect x="20" y="230" width="760" height="50" class="road"/>
+  <rect x="115" y="30" width="30" height="440" class="road"/>
+  <rect x="295" y="30" width="50" height="440" class="road"/>
+  <rect x="560" y="30" width="45" height="440" class="road"/>
+
+  <!-- Penutup Persimpangan agar Jalan Mulus -->
+  <rect x="22" y="437" width="756" height="56" class="road-fill"/>
+  <rect x="22" y="232" width="756" height="46" class="road-fill"/>
+  <rect x="117" y="32" width="26" height="436" class="road-fill"/>
+  <rect x="297" y="32" width="46" height="436" class="road-fill"/>
+  <rect x="562" y="32" width="41" height="436" class="road-fill"/>
+
+  <!-- Garis Tengah Jalan Raya Depan Stasiun -->
+  <line x1="30" y1="465" x2="280" y2="465" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10,10"/>
+  <line x1="365" y1="465" x2="770" y2="465" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10,10"/>
+
+  <!-- Zebra Cross (横断歩道) di Depan Stasiun -->
+  <g fill="#64748b">
+    <rect x="294" y="441" width="52" height="6" rx="1"/>
+    <rect x="294" y="452" width="52" height="6" rx="1"/>
+    <rect x="294" y="463" width="52" height="6" rx="1"/>
+    <rect x="294" y="474" width="52" height="6" rx="1"/>
+    <rect x="294" y="485" width="52" height="6" rx="1"/>
+  </g>
+
+  <!-- Stasiun (駅) di Bawah -->
+  <g>
+    <rect x="210" y="512" width="380" height="68" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5" rx="10"/>
+    <rect x="290" y="512" width="60" height="12" fill="#2563eb"/>
+    <text x="415" y="555" class="jp-title" font-size="26" fill="#1e3a8a">駅（北口）</text>
+  </g>
+
+  <!-- Titik Awal (いまここ) di Pintu Utara Stasiun -->
+  <g transform="translate(320, 504)">
+    <polygon points="0,-16 -8,-4 -3,-4 -3,6 3,6 3,-4 8,-4" fill="#dc2626"/>
+    <rect x="-42" y="20" width="84" height="22" rx="11" fill="#dc2626"/>
+    <text x="0" y="35" font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">いまここ</text>
+  </g>
+
+  <!-- Bangunan Netral Pengisi Sudut Kiri Atas -->
+  <rect x="28" y="120" width="76" height="90" class="bldg-neutral"/>
+
+  <!-- BARIS 1 (Sebrang Zebra Cross): D | 郵便局 | 銀行 | コンビニ -->
+  <!-- Target D: Sisi Paling Kiri Jalan Raya -->
+  <g>
+    <rect x="25" y="315" width="80" height="105" class="bldg-target"/>
+    <circle cx="65" cy="367" r="19" class="badge"/>
+    <text x="65" y="367" class="badge-text">D</text>
+  </g>
+
+  <!-- Kantor Pos (郵便局) -->
+  <g>
+    <rect x="155" y="300" width="130" height="120" class="bldg-public"/>
+    <circle cx="220" cy="340" r="18" fill="#fee2e2"/>
+    <text x="220" y="348" font-family="sans-serif" font-size="22" font-weight="800" fill="#dc2626" text-anchor="middle">〒</text>
+    <text x="220" y="392" class="jp-title" font-size="20">郵便局</text>
+  </g>
+
+  <!-- Bank (銀行) -->
+  <g>
+    <rect x="355" y="300" width="195" height="120" class="bldg-public"/>
+    <circle cx="452" cy="340" r="18" fill="#dbeafe"/>
+    <text x="452" y="348" font-family="sans-serif" font-size="21" font-weight="800" fill="#1d4ed8" text-anchor="middle">¥</text>
+    <text x="452" y="392" class="jp-title" font-size="22">銀行</text>
+  </g>
+
+  <!-- Minimarket (コンビニ) -->
+  <g>
+    <rect x="615" y="300" width="155" height="120" class="bldg-public"/>
+    <rect x="664" y="324" width="56" height="24" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="692" y="341" font-family="sans-serif" font-size="13" font-weight="800" fill="#15803d" text-anchor="middle">24H</text>
+    <text x="692" y="392" class="jp-title" font-size="20">コンビニ</text>
+  </g>
+
+  <!-- BARIS 2 (Utara Jalan Sudut Pertama): A | 公園 + B | 病院 + C -->
+  <!-- Target A: Belakang Kantor Pos -->
+  <g>
+    <rect x="165" y="115" width="110" height="98" class="bldg-target"/>
+    <circle cx="220" cy="164" r="19" class="badge"/>
+    <text x="220" y="164" class="badge-text">A</text>
+  </g>
+
+  <!-- Taman (公園) -->
+  <g>
+    <rect x="355" y="95" width="102" height="120" fill="#dcfce7" stroke="#16a34a" stroke-width="2.2" rx="12"/>
+    <circle cx="384" cy="128" r="14" fill="#4ade80"/>
+    <circle cx="428" cy="124" r="12" fill="#4ade80"/>
+    <circle cx="406" cy="116" r="11" fill="#86efac"/>
+    <text x="406" y="184" class="jp-title" font-size="21" fill="#14532d">公園</text>
+  </g>
+
+  <!-- Target B: Tepat di Sebelah Taman (公園のすぐ隣) -->
+  <g>
+    <rect x="468" y="122" width="82" height="93" class="bldg-target"/>
+    <circle cx="509" cy="168" r="19" class="badge"/>
+    <text x="509" y="168" class="badge-text">B</text>
+  </g>
+
+  <!-- Rumah Sakit (病院) -->
+  <g>
+    <rect x="615" y="138" width="155" height="78" class="bldg-public"/>
+    <g transform="translate(650, 177)">
+      <rect x="-12" y="-4" width="24" height="8" fill="#dc2626" rx="1"/>
+      <rect x="-4" y="-12" width="8" height="24" fill="#dc2626" rx="1"/>
+    </g>
+    <text x="712" y="185" class="jp-title" font-size="20">病院</text>
+  </g>
+
+  <!-- Target C: Pojok Kanan Atas di Belakang Rumah Sakit -->
+  <g>
+    <rect x="678" y="34" width="92" height="88" class="bldg-target"/>
+    <circle cx="724" cy="78" r="19" class="badge"/>
+    <text x="724" y="78" class="badge-text">C</text>
+  </g>
+</svg>
